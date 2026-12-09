@@ -125,6 +125,8 @@ or
 
 <h2 id="results">⚡ Results</h2>
 
+See the [Deblurring Benchmark Leaderboard](https://deblurring.io/benchmarks.html?ref=vlu-net) for VLU-Net's deblurring results.
+
 <p align="center">
     <img width=90% src="figures/5task.png"/>
 </p>
@@ -148,3 +150,7 @@ or
 <h2 id="acknowledgement"> 🤗 Acknowledgement</h2>
 
 This work is based on [Restormer](https://github.com/swz30/Restormer), [DGUNet](https://github.com/MC-E/Deep-Generalized-Unfolding-Networks-for-Image-Restoration), [open_clip](https://github.com/mlfoundations/open_clip). Thanks for their outstanding work.
+
+## License
+
+VLU-Net's original code is available under the [MIT License](LICENSE).
